@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>La Pica de la Jenny</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        🌭 La Pica de la Jenny – Sistema Interno
+    </header>
+
+    <!-- DATOS DEL PEDIDO -->
+    <section class="cliente-box">
+        <label for="nombreCliente"><strong>Nombre del cliente</strong></label>
+        <input type="text" id="nombreCliente">
+    </section>
+
+    <!-- CARTA -->
+    <h2>📋 Carta</h2>
+    <div id="productos" class="grid-productos"></div>
+
+    <!-- COMANDA -->
+    <h2>🧾 Comanda</h2>
+
+    <div class="comanda">
+        <p><strong>Cliente:</strong> <span id="clienteMostrado">Sin nombre</span></p>
+        <p><strong>Pedido N°:</strong> <span id="numeroPedido">1</span></p>
+
+        <ul id="pedido"></ul>
+
+        <h3>Total: $<span id="total">0</span></h3>
+
+        <p class="interna">COMANDA INTERNA – USO COCINA</p>
+    </div>
+
+    <!-- BOTONES -->
+    <div class="botones">
+        <button id="verDia">📊 Pedidos del día</button>
+        <button id="imprimir">🖨️ Imprimir comanda</button>
+    </div>
+
+    <!-- RESUMEN -->
+    <div id="resumenDia" class="resumen"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

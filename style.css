@@ -1,0 +1,802 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff3e0;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #d32f2f, #ff7043);
+    color: white;
+    padding: 16px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* CONTENEDOR */
+.container {
+    padding: 15px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 2px solid #ff7043;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* GRILLA PRODUCTOS */
+#productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+/* CUADRO PRODUCTO */
+.producto {
+    background: white;
+    border-radius: 14px;
+    padding: 14px 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    cursor: pointer;
+}
+
+.producto h3 {
+    font-size: 14px;
+    color: #d32f2f;
+    margin: 0;
+}
+
+.producto p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #2e7d32;
+    margin-top: 6px;
+}
+
+/* PEDIDO */
+#pedido {
+    margin-top: 20px;
+    padding-left: 18px;
+}
+
+#total {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* IMPRESIÓN */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #pedido, #pedido *, #total {
+        visibility: visible;
+    }
+}
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #fff3e0;
+}
+
+header {
+    background: linear-gradient(90deg, #d32f2f, #ff7043);
+    color: white;
+    padding: 20px;
+    font-size: 22px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARTA */
+.carta {
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+}
+
+.productos-grid button {
+    background: #ffe0b2;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.productos-grid button:hover {
+    background: #ffb74d;
+    transform: scale(1.03);
+}
+
+/* COMANDA */
+.comanda {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.comanda input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+.comanda ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.comanda li {
+    padding: 6px;
+    border-bottom: 1px dashed #ccc;
+    font-size: 14px;
+}
+
+.total {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+}
+
+.botones {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.botones button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#confirmar {
+    background: #4caf50;
+    color: white;
+}
+
+#imprimir {
+    background: #1976d2;
+    color: white;
+}
+
+.botones button:hover {
+    opacity: 0.9;
+}
+.item-pedido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    font-size: 14px;
+}
+
+.btn-eliminar {
+    background: #e74c3c;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+.btn-eliminar:hover {
+    background: #c0392b;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+header {
+    background: #c0392b;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;
+    padding: 15px;
+    gap: 15px;
+}
+
+#productos {
+    width: 65%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+}
+
+.producto {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+.producto:hover {
+    background: #ffecec;
+}
+
+.producto h3 {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.producto p {
+    font-weight: bold;
+    color: #c0392b;
+}
+
+#panel {
+    width: 35%;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+#panel input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+#pedido {
+    list-style: none;
+    padding: 0;
+}
+
+.item-pedido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f8f8;
+    margin-bottom: 6px;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn-eliminar {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+.total {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.botones button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#imprimir {
+    background: #27ae60;
+    color: white;
+}
+
+#nuevoPedido {
+    background: #2980b9;
+    color: white;
+}
+
+#resumenDia {
+    background: #8e44ad;
+    color: white;
+    grid-column: span 2;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #panel, #panel * {
+        visibility: visible;
+    }
+    #panel {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        box-shadow: none;
+    }
+}
+body {
+    font-family: Arial;
+    background: #fff3cd;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #b02a37;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.producto {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,.2);
+}
+
+.producto:hover {
+    background: #ffe69c;
+}
+
+#pedido li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.eliminar {
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.botones {
+    margin-top: 15px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #198754;
+    color: white;
+    margin: 5px;
+}
+
+.resumen {
+    margin-top: 20px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+/* ================== IMPRESIÓN COMANDA ================== */
+@media print {
+
+  body {
+    background: white;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  /* OCULTAR TODO */
+  button,
+  .producto,
+  #productos,
+  #verDia,
+  input,
+  header,
+  nav {
+    display: none !important;
+  }
+
+  /* MOSTRAR SOLO COMANDA */
+  .comanda {
+    display: block;
+    width: 100%;
+    padding: 10px;
+  }
+
+  h1, h2, h3 {
+    text-align: center;
+    margin: 5px 0;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+  }
+
+  li {
+    font-size: 16px;
+    margin-bottom: 6px;
+    border-bottom: 1px dashed #000;
+    padding-bottom: 4px;
+  }
+
+  /* PRECIO AL FINAL */
+  .total {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+    margin-top: 10px;
+  }
+
+  /* EVITA HOJAS EXTRA */
+  * {
+    page-break-inside: avoid;
+  }
+
+  @page {
+    size: auto;
+    margin: 10mm;
+  }
+}
+/* ================= IMPRESIÓN TIPO COMANDA ================= */
+@media print {
+
+    body {
+        font-family: monospace;
+        background: white;
+        color: black;
+    }
+
+    /* ocultar todo */
+    body * {
+        visibility: hidden;
+    }
+
+    /* mostrar SOLO la comanda */
+    h1,
+    h2,
+    .cliente-comanda,
+    #pedido,
+    h3,
+    #total {
+        visibility: visible;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    h2 {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    .cliente-comanda {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    ul#pedido {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    ul#pedido li {
+        font-size: 13px;
+        margin-bottom: 4px;
+    }
+
+    h3 {
+        text-align: right;
+        margin-top: 10px;
+        font-size: 14px;
+    }
+
+    /* quitar botones */
+    .botones,
+    #productos,
+    #resumenDia,
+    input {
+        display: none !important;
+    }
+}
+/* ================== IMPRESIÓN COMANDA ================== */
+@media print {
+
+    body {
+        background: white;
+        margin: 0;
+        padding: 0;
+        font-size: 12px;
+    }
+
+    /* Ocultar todo lo que NO se imprime */
+    header,
+    .grid-productos,
+    .botones,
+    .cliente-box,
+    #verDia,
+    #imprimir,
+    #resumenDia {
+        display: none !important;
+    }
+
+    /* Área de la comanda */
+    .comanda {
+        width: 58mm;           /* sirve para 58mm y 80mm */
+        max-width: 58mm;
+        padding: 5mm;
+        margin: 0 auto;
+        border: none;
+    }
+
+    /* Texto */
+    .comanda p,
+    .comanda h3,
+    .comanda span,
+    .comanda li {
+        font-size: 12px;
+    }
+
+    /* Lista del pedido */
+    #pedido {
+        padding: 0;
+        margin: 5px 0;
+        list-style: none;
+    }
+
+    #pedido li {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 3px;
+    }
+
+    /* Quitar botones de eliminar */
+    #pedido button {
+        display: none;
+    }
+
+    /* Texto interno */
+    .interna {
+        text-align: center;
+        font-size: 10px;
+        font-weight: bold;
+        margin-top: 5px;
+    }
+}
+@media print {
+
+    /* Ocultar input y label del nombre */
+    .cliente-box,
+    #nombreCliente,
+    label[for="nombreCliente"] {
+        display: none !important;
+    }
+
+    /* Mostrar SOLO el nombre real en la comanda */
+    .cliente-comanda {
+        display: block;
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    /* Asegurar que NO se impriman placeholders */
+    input::placeholder {
+        color: transparent !important;
+    }
+
+}
+@media print {
+
+    /* Ocultar input y su placeholder */
+    #nombreCliente {
+        display: none !important;
+    }
+
+    /* Evitar que se imprima texto tipo "Ej: Camila" */
+    input::placeholder {
+        color: transparent !important;
+    }
+
+}
+@media print {
+
+    /* Ocultar COMPLETAMENTE el bloque del nombre */
+    .cliente-box,
+    .cliente-box * {
+        display: none !important;
+        visibility: hidden !important;
+    }
+
+    /* Asegurar que ningún input se imprima */
+    input,
+    input::placeholder {
+        display: none !important;
+        visibility: hidden !important;
+        color: transparent !important;
+    }
+
+    /* Mostrar SOLO el nombre real en la comanda */
+    .cliente-comanda,
+    #clienteMostrado {
+        display: block !important;
+        visibility: visible !important;
+    }
+}
+@media print {
+
+    /* ===== CONFIG GENERAL ===== */
+    body {
+        background: white;
+        margin: 0;
+        padding: 0;
+        font-family: monospace;
+        font-size: 12px;
+        color: black;
+    }
+
+    @page {
+        size: auto;
+        margin: 5mm;
+    }
+
+    /* ===== OCULTAR TODO LO QUE NO SE IMPRIME ===== */
+    header,
+    .grid-productos,
+    #productos,
+    .producto,
+    .botones,
+    #verDia,
+    #imprimir,
+    #resumenDia,
+    .cliente-box,
+    label,
+    input {
+        display: none !important;
+        visibility: hidden !important;
+    }
+
+    /* ===== ELIMINAR PLACEHOLDERS (Ej: Camila) DEFINITIVO ===== */
+    input::placeholder,
+    input::-webkit-input-placeholder,
+    input::-moz-placeholder,
+    input:-ms-input-placeholder,
+    input::-ms-input-placeholder {
+        color: transparent !important;
+        opacity: 0 !important;
+        display: none !important;
+        visibility: hidden !important;
+        content: "" !important;
+    }
+
+    /* ===== MOSTRAR SOLO LA COMANDA ===== */
+    h1,
+    h2,
+    .cliente-comanda,
+    #pedido,
+    h3,
+    #total,
+    #clienteMostrado {
+        display: block !important;
+        visibility: visible !important;
+    }
+
+    /* ===== FORMATO COMANDA ===== */
+    h1 {
+        text-align: center;
+        font-size: 16px;
+        margin: 0 0 4px 0;
+    }
+
+    h2 {
+        text-align: center;
+        font-size: 14px;
+        margin: 0 0 6px 0;
+    }
+
+    .cliente-comanda {
+        font-size: 12px;
+        margin-bottom: 6px;
+    }
+
+    /* ===== LISTA DE PEDIDO ===== */
+    #pedido {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    #pedido li {
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        margin-bottom: 3px;
+        border-bottom: 1px dashed #000;
+        padding-bottom: 2px;
+    }
+
+    /* Quitar botones de eliminar */
+    #pedido button {
+        display: none !important;
+    }
+
+    /* ===== TOTAL ===== */
+    h3 {
+        text-align: right;
+        font-size: 13px;
+        margin-top: 6px;
+    }
+
+    /* ===== EVITAR CORTES RAROS ===== */
+    * {
+        page-break-inside: avoid;
+    }
+}
